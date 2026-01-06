@@ -1,169 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Made By Zii | Editing & Film</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, Helvetica, sans-serif;
-    }
-
-    body {
-      background-color: #0b0b0b;
-      color: #f2f2f2;
-      line-height: 1.6;
-    }
-
-    header {
-      height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 40px;
-    }
-
-    header h1 {
-      font-size: 3rem;
-      letter-spacing: 2px;
-    }
-
-    header p {
-      margin-top: 15px;
-      font-size: 1.2rem;
-      color: #bdbdbd;
-    }
-
-    section {
-      max-width: 1000px;
-      margin: auto;
-      padding: 80px 40px;
-    }
-
-    h2 {
-      font-size: 2rem;
-      margin-bottom: 20px;
-      border-bottom: 2px solid #1f1f1f;
-      display: inline-block;
-      padding-bottom: 5px;
-    }
-
-    .about p {
-      margin-top: 20px;
-      color: #cccccc;
-      max-width: 700px;
-    }
-
-    .work {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-      margin-top: 30px;
-    }
-
-    .work-item {
-      background-color: #141414;
-      padding: 20px;
-      border-radius: 6px;
-      text-align: center;
-      color: #888;
-    }
-
-    .work-item span {
-      display: block;
-      margin-top: 10px;
-      font-size: 0.9rem;
-    }
-
-    .contact {
-      text-align: center;
-    }
-
-    .contact p {
-      margin-top: 20px;
-      color: #bdbdbd;
-    }
-
-    .contact a {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 12px 30px;
-      border: 1px solid #ffffff;
-      color: #ffffff;
-      text-decoration: none;
-      transition: 0.3s ease;
-    }
-
-    .contact a:hover {
-      background-color: #ffffff;
-      color: #000000;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px;
-      font-size: 0.85rem;
-      color: #666;
-    }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Made By Zii Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
-
-  <!-- HERO -->
-  <header>
-    <div>
-      <h1>MADE BY ZII</h1>
-      <p>Editing & Film</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title">Made By Zii Portfolio</h1>
+      <nav class="site-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
   </header>
 
-  <!-- ABOUT -->
-  <section class="about">
-    <h2>About</h2>
-    <p>
-      Made By Zii is an editor and filmmaker focused on clean storytelling,
-      strong pacing, and visual impact. With a sharp eye for detail and rhythm,
-      Zii brings footage to life through intentional cuts, cinematic flow,
-      and purposeful emotion. Whether shaping short-form content or long-form
-      projects, the goal is always the same: tell the story right and make it hit.
-    </p>
-  </section>
+  <main class="container">
+    <section id="about">
+      <h2>About</h2>
+      <p>Made By Zii specializes in editing and film with an emphasis on cinematic storytelling and precise execution. Every cut is intentional, every moment designed to keep the viewer locked in. From raw footage to final delivery, Zii focuses on creating visuals that feel polished, engaging, and emotionally grounded.</p>
+    </section>
 
-  <!-- WORK -->
-  <section>
-    <h2>Work</h2>
-    <div class="work">
-      <div class="work-item">
-        Work coming soon
-        <span>Reels • Short Films • Client Projects</span>
-      </div>
-      <div class="work-item">
-        Work coming soon
-        <span>Music Videos • Social Content</span>
-      </div>
-      <div class="work-item">
-        Work coming soon
-        <span>Commercial / Narrative</span>
-      </div>
-    </div>
-  </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>Coming soon — a selection of recent edits and film work. Check back soon.</p>
+    </section>
 
-  <!-- CONTACT -->
-  <section class="contact">
-    <h2>Contact</h2>
-    <p>Let’s work. Available for editing and film projects.</p>
-    <a href="mailto:your@email.com">Email Me</a>
-  </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:shotbyzi@gmail.com">shotbyzi@gmail.com</a></p>
+    </section>
+  </main>
 
-  <footer>
-    © 2026 Made By Zii
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Made By Zii</div>
   </footer>
 
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
